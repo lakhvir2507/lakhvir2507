@@ -6,9 +6,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?lines=AI+%7C+Machine+Learning+%7C+Data+Science;Building+Real+World+AI+Applications;Future+AI+Engineer+🚀;Open+to+Internships&center=true&width=600&height=45">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lakhvir2507&label=Profile%20Views&color=blue&style=flat" />
-</p>
 
 ---
 
@@ -78,34 +75,6 @@
 
 ---
 
-## ⚡ GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lakhvir2507&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakhvir2507&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakhvir2507&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lakhvir2507&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 🐍 Contribution Snake (Animated)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lakhvir2507/lakhvir2507/output/github-contribution-grid-snake.svg" />
-</p>
-
----
 
 ## 🌐 Connect With Me
 
